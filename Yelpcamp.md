@@ -1,1 +1,13 @@
-後端
+後端:  
+* Express搭配mongoose
+  * RESTful API
+
+* http相關
+  * body-parser
+  * method-override
+  * connect-flash
+
+* Auth相關
+  * passport
+  * passport-local
+  * passport-mongoose
