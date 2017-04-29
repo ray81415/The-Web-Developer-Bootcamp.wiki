@@ -8,6 +8,6 @@
   * [connect-flash](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/connect-flash%E7%94%A8%E6%B3%95)
 
 * Auth相關
-  * passport
+  * [passport](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport)
   * passport-local
   * passport-mongoose
