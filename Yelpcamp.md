@@ -10,4 +10,4 @@
 * Auth相關
   * [passport](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport)
   * [passport-local](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport-local)
-  * passport-mongoose
+  * [passport-mongoose](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport-local-mongoose)
