@@ -13,3 +13,4 @@
   * [passport-mongoose](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport-local-mongoose)
   * [利用passport註冊new user](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/%E5%88%A9%E7%94%A8passport%E8%A8%BB%E5%86%8Anew-user)
   * [在login時認証user的方法](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/%E5%9C%A8login%E6%99%82%E8%AA%8D%E8%A8%BCuser%E7%9A%84%E6%96%B9%E6%B3%95)
+  * [在user進行CRUD時確認user是否login](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/%E5%9C%A8user%E9%80%B2%E8%A1%8CCRUD%E6%99%82%E7%A2%BA%E8%AA%8Duser%E6%98%AF%E5%90%A6login)
