@@ -11,3 +11,4 @@
   * [passport](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport)
   * [passport-local](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport-local)
   * [passport-mongoose](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/passport-local-mongoose)
+  * [利用passport註冊new user](https://github.com/ray81415/The-Web-Developer-Bootcamp/wiki/%E5%88%A9%E7%94%A8passport%E8%A8%BB%E5%86%8Anew-user)
