@@ -1,3 +1,5 @@
+# 重點在註解
+
 ```javascript
 // REGISTER ROUTE
 router.get('/register', (req, res) => {
